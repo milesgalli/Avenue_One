@@ -1,0 +1,1472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Avenue One — Uluwatu's First Gamified Social Venue</title>
+<meta name="description" content="Avenue One is raising USD $12M to build Uluwatu's first purpose-built participation venue. 54.6% EBITDA. 30% equity retained. Raise closes Q4 2026.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<!-- ─── REPLACE THIS WITH YOUR CALENDLY USERNAME ─────────────────────────── -->
+<!-- e.g. https://calendly.com/miles-galli/30min                              -->
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<style>
+/* ─── TOKENS ─────────────────────────────────────────────────────────────── */
+:root {
+  --bone:   #E8E0D0;
+  --jungle: #1C2E1E;
+  --olive:  #4A5E3A;
+  --sand:   #C4B49A;
+  --white:  #FFFFFF;
+  --max:    1280px;
+  --pad:    80px;
+}
+@media (max-width: 900px) {
+  :root { --pad: 28px; }
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bone);
+  color: var(--jungle);
+  font-family: 'Lora', serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+/* ─── TYPOGRAPHY UTILS ───────────────────────────────────────────────────── */
+.eyebrow {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sand);
+}
+.h-display {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: clamp(36px, 5vw, 60px);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: var(--bone);
+}
+.h1 {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: clamp(28px, 3.5vw, 42px);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+.h2 {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: clamp(22px, 2.5vw, 30px);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+.label {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sand);
+}
+.body-lg {
+  font-family: 'Lora', serif;
+  font-size: 17px;
+  line-height: 1.7;
+}
+.data {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+}
+/* ─── LAYOUT ─────────────────────────────────────────────────────────────── */
+.container {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+.section {
+  padding: 80px var(--pad);
+  max-width: var(--max);
+  margin: 0 auto;
+}
+.divider {
+  height: 1px;
+  background: var(--sand);
+  opacity: 0.3;
+  max-width: var(--max);
+  margin: 0 auto;
+}
+/* ─── HEADER ─────────────────────────────────────────────────────────────── */
+.site-header {
+  background: var(--jungle);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.header-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 20px var(--pad);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: var(--bone);
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+.header-cta {
+  display: inline-block;
+  padding: 9px 22px;
+  background: var(--olive);
+  color: var(--bone);
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 0.01em;
+  border-radius: 3px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.header-cta:hover { background: #3d5131; }
+/* ─── HERO ───────────────────────────────────────────────────────────────── */
+.hero {
+  background: var(--jungle);
+  padding: 100px var(--pad) 90px;
+}
+.hero-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.hero-eyebrow {
+  margin-bottom: 20px;
+}
+.hero-headline {
+  margin-bottom: 28px;
+}
+.hero-sub {
+  font-family: 'Lora', serif;
+  font-size: 17px;
+  color: var(--sand);
+  line-height: 1.65;
+  margin-bottom: 40px;
+  max-width: 480px;
+}
+.hero-btn-row {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.btn-primary {
+  display: inline-block;
+  padding: 14px 28px;
+  background: var(--bone);
+  color: var(--jungle);
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  border-radius: 3px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.btn-primary:hover { background: #d4ccc0; }
+.btn-ghost {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: var(--sand);
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.btn-ghost:hover { color: var(--bone); }
+.hero-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+}
+.stat-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(196,180,154,0.15);
+  padding: 28px 24px;
+}
+.stat-card:first-child { border-radius: 3px 0 0 0; }
+.stat-card:nth-child(2) { border-radius: 0 3px 0 0; }
+.stat-card:nth-child(3) { border-radius: 0 0 0 3px; }
+.stat-card:last-child { border-radius: 0 0 3px 0; }
+.stat-n {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 36px;
+  color: var(--bone);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.stat-l {
+  font-family: 'Lora', serif;
+  font-size: 13px;
+  color: var(--sand);
+  line-height: 1.4;
+  font-style: italic;
+}
+@media (max-width: 860px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 48px; }
+}
+/* ─── THREE MODES ─────────────────────────────────────────────────────────── */
+.modes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  margin-top: 48px;
+}
+.mode-card {
+  background: var(--white);
+  padding: 32px 28px;
+}
+.mode-time {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sand);
+  margin-bottom: 10px;
+}
+.mode-name {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: var(--jungle);
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+}
+.mode-desc {
+  font-family: 'Lora', serif;
+  font-size: 14px;
+  color: var(--jungle);
+  line-height: 1.65;
+}
+@media (max-width: 760px) {
+  .modes-grid { grid-template-columns: 1fr; }
+}
+/* ─── MOAT SECTION ───────────────────────────────────────────────────────── */
+.moat-section {
+  background: var(--jungle);
+  padding: 80px var(--pad);
+}
+.moat-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+.moat-body {
+  font-family: 'Lora', serif;
+  font-size: 16px;
+  color: var(--sand);
+  line-height: 1.7;
+  margin-top: 20px;
+}
+.moat-list {
+  list-style: none;
+  margin-top: 24px;
+}
+.moat-list li {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: var(--bone);
+  padding: 10px 0 10px 24px;
+  position: relative;
+  border-bottom: 1px solid rgba(196,180,154,0.15);
+}
+.moat-list li:last-child { border-bottom: none; }
+.moat-list li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--olive);
+}
+.moat-numbers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+}
+.mn-block {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(196,180,154,0.12);
+  padding: 28px 24px;
+}
+.mn-n {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 40px;
+  color: var(--bone);
+  letter-spacing: -0.04em;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.mn-l {
+  font-family: 'Lora', serif;
+  font-size: 13px;
+  color: var(--sand);
+  font-style: italic;
+  line-height: 1.4;
+}
+@media (max-width: 860px) {
+  .moat-inner { grid-template-columns: 1fr; gap: 40px; }
+}
+/* ─── RETURNS SECTION ────────────────────────────────────────────────────── */
+.returns-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2px;
+  margin-top: 48px;
+}
+.returns-card {
+  background: var(--white);
+  padding: 28px 20px;
+  position: relative;
+}
+.returns-card.highlight { background: var(--olive); }
+.rc-num {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 40px;
+  color: rgba(196,180,154,0.3);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  margin-bottom: 10px;
+}
+.highlight .rc-num { color: rgba(232,224,208,0.25); }
+.rc-label {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--olive);
+  margin-bottom: 6px;
+}
+.highlight .rc-label { color: rgba(232,224,208,0.65); }
+.rc-title {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  color: var(--jungle);
+  line-height: 1.25;
+  margin-bottom: 8px;
+}
+.highlight .rc-title { color: var(--bone); }
+.rc-desc {
+  font-family: 'Lora', serif;
+  font-size: 12px;
+  color: #5a5a4a;
+  line-height: 1.5;
+}
+.highlight .rc-desc { color: rgba(232,224,208,0.75); }
+@media (max-width: 900px) {
+  .returns-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 540px) {
+  .returns-grid { grid-template-columns: 1fr; }
+}
+/* ─── ABOUT ──────────────────────────────────────────────────────────────── */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+  margin-top: 48px;
+}
+.about-body p {
+  font-family: 'Lora', serif;
+  font-size: 16px;
+  color: var(--jungle);
+  line-height: 1.75;
+  margin-bottom: 20px;
+}
+.about-sidebar {}
+.sidebar-card {
+  background: var(--white);
+  padding: 28px 24px;
+  margin-bottom: 2px;
+}
+.sidebar-card-label {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sand);
+  margin-bottom: 8px;
+}
+.sidebar-card-val {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  color: var(--jungle);
+}
+@media (max-width: 860px) {
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
+}
+/* ─── LEAD MAGNET ────────────────────────────────────────────────────────── */
+.lead-magnet-section {
+  background: var(--jungle);
+  padding: 80px var(--pad);
+}
+.lead-magnet-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.lm-copy {}
+.lm-headline {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: clamp(24px, 3vw, 36px);
+  color: var(--bone);
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+.lm-sub {
+  font-family: 'Lora', serif;
+  font-size: 16px;
+  color: var(--sand);
+  line-height: 1.65;
+  margin-bottom: 24px;
+}
+.lm-bullets {
+  list-style: none;
+  margin-bottom: 0;
+}
+.lm-bullets li {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: var(--sand);
+  padding: 6px 0 6px 20px;
+  position: relative;
+  border-bottom: 1px solid rgba(196,180,154,0.15);
+}
+.lm-bullets li:last-child { border-bottom: none; }
+.lm-bullets li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--olive);
+}
+/* Form panel */
+.lm-form-panel {
+  background: var(--bone);
+  padding: 40px 36px;
+  border-radius: 2px;
+}
+.lm-form-title {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  color: var(--jungle);
+  letter-spacing: -0.02em;
+  margin-bottom: 6px;
+}
+.lm-form-sub {
+  font-family: 'Lora', serif;
+  font-style: italic;
+  font-size: 14px;
+  color: #6b6b5b;
+  margin-bottom: 28px;
+}
+.form-field {
+  margin-bottom: 16px;
+}
+.form-label {
+  display: block;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--jungle);
+  margin-bottom: 7px;
+}
+.form-input {
+  width: 100%;
+  padding: 11px 14px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  color: var(--jungle);
+  background: var(--white);
+  border: 1px solid var(--sand);
+  border-radius: 2px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.form-input:focus { border-color: var(--olive); }
+.form-input::placeholder { color: #bbb; }
+.form-submit {
+  width: 100%;
+  padding: 13px;
+  background: var(--jungle);
+  color: var(--bone);
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: background 0.15s;
+}
+.form-submit:hover { background: #253d27; }
+.form-note {
+  font-family: 'Lora', serif;
+  font-style: italic;
+  font-size: 12px;
+  color: #8a8a7a;
+  margin-top: 10px;
+  text-align: center;
+  line-height: 1.5;
+}
+/* Success state */
+.lm-success {
+  display: none;
+  text-align: center;
+  padding: 40px 20px;
+}
+.lm-success.visible { display: block; }
+.success-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--olive);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+.success-title {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: var(--jungle);
+  margin-bottom: 10px;
+}
+.success-body {
+  font-family: 'Lora', serif;
+  font-size: 15px;
+  color: #5a5a4a;
+  line-height: 1.65;
+  margin-bottom: 20px;
+}
+.success-steps {
+  list-style: none;
+  text-align: left;
+  margin-bottom: 24px;
+  background: var(--bone);
+  padding: 20px 20px;
+  border-radius: 2px;
+}
+.success-steps li {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: var(--jungle);
+  padding: 6px 0 6px 22px;
+  position: relative;
+  border-bottom: 1px solid rgba(196,180,154,0.4);
+}
+.success-steps li:last-child { border-bottom: none; }
+.success-steps li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 12px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--olive);
+}
+@media (max-width: 860px) {
+  .lead-magnet-inner { grid-template-columns: 1fr; gap: 40px; }
+}
+/* ─── BOOKING SECTION ────────────────────────────────────────────────────── */
+.booking-section {
+  padding: 80px var(--pad);
+}
+.booking-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+}
+.booking-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+  margin-bottom: 48px;
+}
+.booking-checks {
+  list-style: none;
+  margin-top: 20px;
+}
+.booking-checks li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-family: 'Lora', serif;
+  font-size: 15px;
+  color: var(--jungle);
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(196,180,154,0.35);
+  line-height: 1.55;
+}
+.booking-checks li:last-child { border-bottom: none; }
+.check-dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--olive);
+  flex-shrink: 0;
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.booking-note {
+  background: var(--white);
+  padding: 24px 28px;
+  margin-top: 24px;
+  border-left: 4px solid var(--olive);
+}
+.booking-note-label {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sand);
+  margin-bottom: 8px;
+}
+.booking-note-text {
+  font-family: 'Lora', serif;
+  font-style: italic;
+  font-size: 15px;
+  color: var(--jungle);
+  line-height: 1.65;
+}
+/* Calendly container */
+.calendly-wrap {
+  background: var(--white);
+  border-radius: 2px;
+  overflow: hidden;
+  min-height: 700px;
+}
+/* Post-booking thank you */
+.booking-thankyou {
+  display: none;
+  background: var(--jungle);
+  border-radius: 2px;
+  padding: 60px 48px;
+  text-align: center;
+}
+.booking-thankyou.visible { display: block; }
+.ty-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--olive);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+}
+.ty-headline {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 28px;
+  color: var(--bone);
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+}
+.ty-sub {
+  font-family: 'Lora', serif;
+  font-size: 16px;
+  color: var(--sand);
+  line-height: 1.65;
+  max-width: 500px;
+  margin: 0 auto 36px;
+}
+.ty-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  max-width: 720px;
+  margin: 0 auto 36px;
+  text-align: left;
+}
+.ty-step {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(196,180,154,0.15);
+  padding: 22px 20px;
+}
+.ty-step-num {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 28px;
+  color: var(--olive);
+  line-height: 1;
+  margin-bottom: 8px;
+  letter-spacing: -0.03em;
+}
+.ty-step-title {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  color: var(--bone);
+  margin-bottom: 6px;
+}
+.ty-step-desc {
+  font-family: 'Lora', serif;
+  font-size: 12px;
+  color: var(--sand);
+  font-style: italic;
+  line-height: 1.5;
+}
+.ty-prepare {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(196,180,154,0.15);
+  padding: 24px 28px;
+  max-width: 520px;
+  margin: 0 auto;
+  text-align: left;
+}
+.ty-prepare-label {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sand);
+  margin-bottom: 10px;
+}
+.ty-prepare-list {
+  list-style: none;
+}
+.ty-prepare-list li {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: var(--bone);
+  padding: 6px 0 6px 18px;
+  position: relative;
+  border-bottom: 1px solid rgba(196,180,154,0.15);
+}
+.ty-prepare-list li:last-child { border-bottom: none; }
+.ty-prepare-list li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--sand);
+}
+@media (max-width: 700px) {
+  .ty-steps { grid-template-columns: 1fr; }
+  .booking-header { grid-template-columns: 1fr; gap: 32px; }
+}
+/* ─── FOOTER ─────────────────────────────────────────────────────────────── */
+.site-footer {
+  background: var(--jungle);
+  padding: 40px var(--pad);
+}
+.footer-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.footer-logo {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  color: var(--bone);
+  letter-spacing: -0.02em;
+}
+.footer-links {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+.footer-link {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: var(--sand);
+  text-decoration: none;
+}
+.footer-link:hover { color: var(--bone); }
+.footer-legal {
+  font-family: 'Lora', serif;
+  font-style: italic;
+  font-size: 12px;
+  color: rgba(196,180,154,0.5);
+  margin-top: 20px;
+  width: 100%;
+  line-height: 1.6;
+}
+/* ─── FOUNDER GRID RESPONSIVE ────────────────────────────────────────────── */
+@media (max-width: 860px) {
+  #about > div[style*="grid-template-columns:1fr 1fr"] {
+    grid-template-columns: 1fr !important;
+  }
+  #about > div[style*="grid-template-columns:repeat(4"] {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
+/* ─── SCROLLED ANCHOR ─────────────────────────────────────────────────────── */
+.anchor-target {
+  scroll-margin-top: 80px;
+}
+/* ─── UTM HIDDEN ─────────────────────────────────────────────────────────── */
+.utm-hidden { display: none; }
+</style>
+</head>
+<body>
+<!-- ════════════════════════════════════════════════════════════════════════
+     HEADER
+════════════════════════════════════════════════════════════════════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#" class="logo">Avenue One</a>
+    <button class="header-cta" onclick="scrollToBooking('header-nav')">Book a call with Miles</button>
+  </div>
+</header>
+<!-- ════════════════════════════════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow hero-eyebrow">Uluwatu, Bali · Raise open Q4 2026</p>
+      <h1 class="h-display hero-headline">The first participation venue on Bali's most-visited coastline.</h1>
+      <p class="hero-sub">Every venue in Uluwatu currently sells the same product: alcohol, DJs, and views. Some run from afternoon to night, but without a differentiated activity anchoring the experience, guests drift between venues. Spend fragments. No operator captures the full arc of an evening. That fragmentation is a revenue leak. Avenue One is purpose-built to capture it.</p>
+      <div class="hero-btn-row">
+        <button class="btn-primary" onclick="scrollToBooking('hero-cta')">Book a 20-minute call →</button>
+        <button class="btn-ghost" onclick="scrollToMagnet()">Get the free market report</button>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-card">
+        <div class="stat-n">$13.3M</div>
+        <div class="stat-l">Projected Year 1 revenue</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-n">54.6%</div>
+        <div class="stat-l">EBITDA at steady state</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-n">30%</div>
+        <div class="stat-l">Equity retained post-repayment</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-n">18mo</div>
+        <div class="stat-l">Construction moat — zero retrofits</div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ════════════════════════════════════════════════════════════════════════
+     THREE MODES
+════════════════════════════════════════════════════════════════════════ -->
+<div class="divider"></div>
+<div class="section anchor-target" id="product">
+  <p class="label" style="margin-bottom:12px">The venue</p>
+  <h2 class="h1" style="max-width:540px">Three operating modes. One infrastructure. One construction build.</h2>
+  <div class="modes-grid">
+    <div class="mode-card">
+      <div class="mode-time">12pm — 7pm</div>
+      <div class="mode-name">Beer Garden</div>
+      <p class="mode-desc">A 50,000,000 IDR hole-in-one golf challenge. Mechanical surf. Participation mechanics designed to increase dwell time.</p>
+    </div>
+    <div class="mode-card">
+      <div class="mode-time">7pm — 9pm</div>
+      <div class="mode-name">Sunset Social</div>
+      <p class="mode-desc">An iconic cliffside location gives guests every reason to stay. The setting does the work — guests who arrived at 3pm are still there at sunset, and revenue follows naturally from it.</p>
+    </div>
+    <div class="mode-card">
+      <div class="mode-time">9pm — 2am</div>
+      <div class="mode-name">DJ Nightlife</div>
+      <p class="mode-desc">VIP tables. Bottle service. DJ-led dance floor. The same footprint — zero additional infrastructure. Maximum revenue per square metre, per night.</p>
+    </div>
+  </div>
+</div>
+<!-- ════════════════════════════════════════════════════════════════════════
+     MOAT
+════════════════════════════════════════════════════════════════════════ -->
+<section class="moat-section anchor-target" id="moat">
+  <div class="moat-inner">
+    <div>
+      <p class="label" style="color:var(--sand);margin-bottom:14px">The moat</p>
+      <h2 class="h1" style="color:var(--bone);max-width:440px;margin-bottom:0">18 months of construction that any competitor must repeat from zero.</h2>
+      <p class="moat-body">Avenue One is not a better version of something that already exists. A 50,000,000 IDR live golf challenge on a Balinese cliffside — with mechanical surf and a bucking bull visible from the bar — is a genuinely new experience. Not new to Uluwatu. New to the world.</p>
+      <ul class="moat-list">
+        <li>No venue anywhere combines cliffside setting with live prize-pool participation mechanics at this scale</li>
+        <li>Guests don't just watch — they compete, attempt, film, and share. The venue markets itself</li>
+        <li>Every competitor sells passive consumption: alcohol, a DJ, a view. Avenue One sells a story guests tell for years</li>
+        <li>The experience cannot be replicated without rebuilding from the ground up</li>
+      </ul>
+    </div>
+    <div class="moat-numbers">
+      <div class="mn-block">
+        <div class="mn-n">23M+</div>
+        <div class="mn-l">Projected total Bali visitors by 2030 — BPS Statistics Indonesia</div>
+      </div>
+      <div class="mn-block">
+        <div class="mn-n">0</div>
+        <div class="mn-l">Participation venues in the market today</div>
+      </div>
+      <div class="mn-block">
+        <div class="mn-n">$12M</div>
+        <div class="mn-l">Capital required to enter — barrier to late movers</div>
+      </div>
+      <div class="mn-block">
+        <div class="mn-n">18mo</div>
+        <div class="mn-l">Build time a competitor must repeat from zero</div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ════════════════════════════════════════════════════════════════════════
+     RETURNS
+════════════════════════════════════════════════════════════════════════ -->
+<div class="divider"></div>
+<div class="section anchor-target" id="returns">
+  <p class="label" style="margin-bottom:12px">Investor returns</p>
+  <h2 class="h1" style="max-width:600px;margin-bottom:10px">From first dollar deployed to full repayment — verified from the model.</h2>
+  <p style="font-family:'Lora',serif;font-size:15px;color:#5a5a4a;line-height:1.7;max-width:680px;margin-bottom:40px">All figures drawn directly from the Avenue One financial model. Construction burn runs months 1–18. Revenue begins month 19. 80% of operating cash flow is directed to investor repayment from the first day of operations.</p>
+  <div class="returns-grid">
+    <div class="returns-card">
+      <div class="rc-num">01</div>
+      <div class="rc-label">Raise target</div>
+      <div class="rc-title">USD $11.7M Initial Investment</div>
+      <p class="rc-desc">Model initial investment: $11,656,800. Raise target rounded to $12M. Singapore PTE LTD structure. 30% equity retained by investors post-repayment.</p>
+    </div>
+    <div class="returns-card">
+      <div class="rc-num">02</div>
+      <div class="rc-label">Construction — Months 1–18</div>
+      <div class="rc-title">~$65K/mo Operating Burn</div>
+      <p class="rc-desc">Pre-revenue burn averages ~$65,333/mo (staffing + fixed OpEx only). No revenue generated during construction. Capital fully deployed by month 18.</p>
+    </div>
+    <div class="returns-card highlight">
+      <div class="rc-num">03</div>
+      <div class="rc-label">Month 19 — Doors Open</div>
+      <div class="rc-title">$610K Revenue, Month 1</div>
+      <p class="rc-desc">First month of operations generates $610,396 revenue at 44.2% EBITDA margin. Repayment begins immediately — $215,676 directed to investors in month 19 alone.</p>
+    </div>
+    <div class="returns-card">
+      <div class="rc-num">04</div>
+      <div class="rc-label">Months 19–30 — Year 1</div>
+      <div class="rc-title">$13.3M Revenue · 53.2% EBITDA</div>
+      <p class="rc-desc">Year 1 of operations: $13,329,765 total revenue. $7,087,864 EBITDA. Margin scales from 44% at opening to 54.6% at steady state by month 24. ~$5.5M directed to repayment.</p>
+    </div>
+    <div class="returns-card">
+      <div class="rc-num">05</div>
+      <div class="rc-label">Month 41 — Full Repayment</div>
+      <div class="rc-title">Month 23 Post-Opening</div>
+      <p class="rc-desc">Loan balance reaches $0 at model month 41 — 23 months after opening. All $11.7M repaid. Investors retain 30% equity permanently. Quarterly distributions begin immediately.</p>
+    </div>
+  </div>
+  <!-- REPAYMENT TRAJECTORY -->
+  <div style="margin-top:2px;background:var(--white);padding:32px 32px 28px">
+    <p class="label" style="margin-bottom:20px">Repayment trajectory — loan balance by month</p>
+    <div style="display:grid;grid-template-columns:repeat(8,1fr);gap:2px;align-items:end;height:120px;margin-bottom:10px" id="repay-bars">
+      <!-- bars rendered by JS -->
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(8,1fr);gap:2px">
+      <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--sand);text-align:center">M19<br><span style="color:var(--jungle);font-weight:500">$11.4M</span></div>
+      <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--sand);text-align:center">M22<br><span style="color:var(--jungle);font-weight:500">$10.4M</span></div>
+      <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--sand);text-align:center">M24<br><span style="color:var(--jungle);font-weight:500">$9.4M</span></div>
+      <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--sand);text-align:center">M27<br><span style="color:var(--jungle);font-weight:500">$7.5M</span></div>
+      <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--sand);text-align:center">M30<br><span style="color:var(--jungle);font-weight:500">$6.0M</span></div>
+      <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--sand);text-align:center">M33<br><span style="color:var(--jungle);font-weight:500">$4.4M</span></div>
+      <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--sand);text-align:center">M37<br><span style="color:var(--jungle);font-weight:500">$2.2M</span></div>
+      <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--sand);text-align:center">M41<br><span style="color:var(--olive);font-weight:500">$0</span></div>
+    </div>
+  </div>
+  <!-- YEAR SUMMARY ROW -->
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:2px">
+    <div style="background:var(--bone);padding:22px 24px">
+      <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--sand);margin-bottom:8px">Ramp — First 6 months ops</div>
+      <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:26px;color:var(--jungle);letter-spacing:-0.03em;line-height:1;margin-bottom:4px">$5.56M</div>
+      <div style="font-family:'Lora',serif;font-style:italic;font-size:13px;color:#6b6b5b">Revenue · 50.8% EBITDA margin</div>
+    </div>
+    <div style="background:var(--bone);padding:22px 24px">
+      <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--sand);margin-bottom:8px">Year 1 — Months 19–30</div>
+      <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:26px;color:var(--jungle);letter-spacing:-0.03em;line-height:1;margin-bottom:4px">$13.3M</div>
+      <div style="font-family:'Lora',serif;font-style:italic;font-size:13px;color:#6b6b5b">Revenue · 53.2% EBITDA margin</div>
+    </div>
+    <div style="background:var(--olive);padding:22px 24px">
+      <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(232,224,208,0.65);margin-bottom:8px">Year 2 — Months 31–42</div>
+      <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:26px;color:var(--bone);letter-spacing:-0.03em;line-height:1;margin-bottom:4px">$15.1M</div>
+      <div style="font-family:'Lora',serif;font-style:italic;font-size:13px;color:rgba(232,224,208,0.7)">Revenue · 54.6% EBITDA margin</div>
+    </div>
+  </div>
+</div>
+<!-- ════════════════════════════════════════════════════════════════════════
+     ABOUT — TWO FOUNDERS
+════════════════════════════════════════════════════════════════════════ -->
+<div class="divider"></div>
+<div class="section anchor-target" id="about">
+  <p class="label" style="margin-bottom:12px">The team</p>
+  <h2 class="h1" style="max-width:640px;margin-bottom:10px">Two operators. 40 years of combined experience. One venue to build.</h2>
+  <p style="font-family:'Lora',serif;font-size:16px;color:#5a5a4a;line-height:1.7;max-width:680px;margin-bottom:48px">Avenue One is led by a founder pair that covers both sides of the build: Patrick brings the operational infrastructure, construction, and P&L discipline. Miles brings the commercial engine, the market intelligence, and the investor relationships. Neither could build this alone.</p>
+  <!-- FOUNDER CARDS — side by side -->
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px">
+    <!-- PATRICK -->
+    <div style="background:var(--jungle);padding:40px 36px">
+      <div style="display:flex;align-items:center;gap:16px;margin-bottom:28px">
+        <div style="width:52px;height:52px;border-radius:50%;background:var(--olive);display:flex;align-items:center;justify-content:center;flex-shrink:0">
+          <span style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:18px;color:var(--bone)">PO</span>
+        </div>
+        <div>
+          <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:20px;color:var(--bone);letter-spacing:-0.02em;line-height:1.15">Patrick O'Flynn</div>
+          <div style="font-family:'DM Sans',sans-serif;font-size:12px;color:var(--sand);letter-spacing:0.08em;text-transform:uppercase;margin-top:3px">Chief Executive Officer</div>
+        </div>
+      </div>
+      <p style="font-family:'Lora',serif;font-size:15px;color:var(--sand);line-height:1.7;margin-bottom:16px">Patrick is a strategic executive with almost 20 years of global leadership experience scaling businesses from early-stage through rapid growth. He has led P&L-responsible roles managing multi-million dollar budgets across multiple international jurisdictions.</p>
+      <p style="font-family:'Lora',serif;font-size:15px;color:var(--sand);line-height:1.7;margin-bottom:28px">His expertise spans construction and capital project delivery, international regulatory navigation, and building operational teams that execute in fast-moving environments. Patrick has managed complex supply chains, large-scale infrastructure builds, and led organisations through the specific pressures of opening in Southeast Asian markets.</p>
+      <div style="display:grid;grid-template-columns:1fr;gap:1px">
+        <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(196,180,154,0.12);padding:14px 16px">
+          <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--sand);margin-bottom:5px">Role</div>
+          <div style="font-family:'DM Sans',sans-serif;font-size:14px;color:var(--bone)">CEO — Operational strategy, construction oversight, financial controls</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(196,180,154,0.12);padding:14px 16px">
+          <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--sand);margin-bottom:5px">Experience</div>
+          <div style="font-family:'DM Sans',sans-serif;font-size:14px;color:var(--bone)">~20 years — global P&amp;L management, multi-jurisdiction operations</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(196,180,154,0.12);padding:14px 16px">
+          <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--sand);margin-bottom:5px">Specialisation</div>
+          <div style="font-family:'DM Sans',sans-serif;font-size:14px;color:var(--bone)">Construction delivery, Indonesian regulatory environments, team scaling</div>
+        </div>
+      </div>
+    </div>
+    <!-- MILES -->
+    <div style="background:var(--white);padding:40px 36px">
+      <div style="display:flex;align-items:center;gap:16px;margin-bottom:28px">
+        <div style="width:52px;height:52px;border-radius:50%;background:var(--jungle);display:flex;align-items:center;justify-content:center;flex-shrink:0">
+          <span style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:18px;color:var(--bone)">MG</span>
+        </div>
+        <div>
+          <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:20px;color:var(--jungle);letter-spacing:-0.02em;line-height:1.15">Miles Galli</div>
+          <div style="font-family:'DM Sans',sans-serif;font-size:12px;color:var(--sand);letter-spacing:0.08em;text-transform:uppercase;margin-top:3px">Operations Manager</div>
+        </div>
+      </div>
+      <p style="font-family:'Lora',serif;font-size:15px;color:#4a4a3a;line-height:1.7;margin-bottom:16px">Miles has closed over USD $5M in high-value commercial deals across technology, education, and enterprise services — including Tier 1 mining clients BHP, Rio Tinto, and Glencore. He has operated in Bali for years, watching the market develop before most investors took notice.</p>
+      <p style="font-family:'Lora',serif;font-size:15px;color:#4a4a3a;line-height:1.7;margin-bottom:28px">Every Uluwatu pitch he reviewed was a bar with a view and a feeling. No model. No moat. No operator who'd done it before. Avenue One is his answer — backed by 18 months of market research, verified competitor data, and a financial model built to withstand investor scrutiny at any level.</p>
+      <div style="display:grid;grid-template-columns:1fr;gap:1px">
+        <div style="background:var(--bone);padding:14px 16px">
+          <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--sand);margin-bottom:5px">Role</div>
+          <div style="font-family:'DM Sans',sans-serif;font-size:14px;color:var(--jungle)">Commercial lead — investor relations, revenue strategy, go-to-market</div>
+        </div>
+        <div style="background:var(--bone);padding:14px 16px">
+          <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--sand);margin-bottom:5px">Based</div>
+          <div style="font-family:'DM Sans',sans-serif;font-size:14px;color:var(--jungle)">Uluwatu, Bali — galli.miles@gmail.com · +61 0425 433 834</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- COMBINED CREDENTIALS BAR -->
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin-top:2px">
+    <div style="background:var(--olive);padding:20px 22px">
+      <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:28px;color:var(--bone);letter-spacing:-0.03em;line-height:1;margin-bottom:6px">40yr</div>
+      <div style="font-family:'Lora',serif;font-style:italic;font-size:12px;color:rgba(232,224,208,0.75);line-height:1.4">Combined operational experience</div>
+    </div>
+    <div style="background:var(--olive);padding:20px 22px">
+      <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:28px;color:var(--bone);letter-spacing:-0.03em;line-height:1;margin-bottom:6px">$5M+</div>
+      <div style="font-family:'Lora',serif;font-style:italic;font-size:12px;color:rgba(232,224,208,0.75);line-height:1.4">High-value sales closed by Miles</div>
+    </div>
+    <div style="background:var(--olive);padding:20px 22px">
+      <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:28px;color:var(--bone);letter-spacing:-0.03em;line-height:1;margin-bottom:6px">3</div>
+      <div style="font-family:'Lora',serif;font-style:italic;font-size:12px;color:rgba(232,224,208,0.75);line-height:1.4">Tier 1 mining enterprise clients</div>
+    </div>
+    <div style="background:var(--olive);padding:20px 22px">
+      <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:28px;color:var(--bone);letter-spacing:-0.03em;line-height:1;margin-bottom:6px">18mo</div>
+      <div style="font-family:'Lora',serif;font-style:italic;font-size:12px;color:rgba(232,224,208,0.75);line-height:1.4">Market research before raise opens</div>
+    </div>
+  </div>
+</div>
+<!-- ════════════════════════════════════════════════════════════════════════
+     LEAD MAGNET — ULUWATU REVENUE LEAK REPORT
+════════════════════════════════════════════════════════════════════════ -->
+<section class="lead-magnet-section anchor-target" id="report">
+  <div class="lead-magnet-inner">
+    <div class="lm-copy">
+      <p class="label" style="color:var(--sand);margin-bottom:14px">Free market report</p>
+      <h2 class="lm-headline">The Uluwatu Revenue Leak Report</h2>
+      <p class="lm-sub">How much revenue Uluwatu's venues are leaving on the table every night — and why a participation venue captures what a bar never can. 6 pages. Real numbers. Independently sourced.</p>
+      <ul class="lm-bullets">
+        <li>Patron flow benchmarks from Single Fin, El Kabron, and Savaya</li>
+        <li>Revenue-per-guest comparison: passive vs. participation mechanics</li>
+        <li>The Topgolf comparable — what participation does to dwell time</li>
+        <li>The Avenue One thesis in one page: numbers only, no pitch</li>
+        <li>Why the day-to-night fragmentation is structural, not behavioural</li>
+      </ul>
+    </div>
+    <div class="lm-form-panel" id="lm-form-panel">
+      <div id="lm-form-content">
+        <div class="lm-form-title">Get the report</div>
+        <div class="lm-form-sub">Delivered to your inbox in under 2 minutes.</div>
+        <form id="lead-magnet-form" onsubmit="handleLeadMagnet(event)">
+          <!-- UTM params — auto-populated by JS -->
+          <input type="hidden" name="utm_source" id="lm_utm_source">
+          <input type="hidden" name="utm_medium" id="lm_utm_medium">
+          <input type="hidden" name="utm_campaign" id="lm_utm_campaign">
+          <div class="form-field">
+            <label class="form-label" for="lm-name">First name</label>
+            <input class="form-input" type="text" id="lm-name" name="first_name" placeholder="James" required autocomplete="given-name">
+          </div>
+          <div class="form-field">
+            <label class="form-label" for="lm-email">Email address</label>
+            <input class="form-input" type="email" id="lm-email" name="email" placeholder="james@example.com" required autocomplete="email">
+          </div>
+          <button type="submit" class="form-submit">Send me the report →</button>
+          <p class="form-note">No spam. One email — the report. That's it.</p>
+        </form>
+      </div>
+      <div class="lm-success" id="lm-success">
+        <div class="success-icon">
+          <svg width="22" height="18" viewBox="0 0 22 18" fill="none">
+            <polyline points="2,9 8,15 20,3" stroke="#E8E0D0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="success-title">The report is on its way.</div>
+        <p class="success-body">Check your inbox in the next two minutes. If it's not there, check your spam folder — then email Miles directly and he'll send it manually.</p>
+        <ul class="success-steps">
+          <li>The report will arrive from galli.miles@gmail.com</li>
+          <li>It's 6 pages — takes about 8 minutes to read</li>
+          <li>If the numbers change your thinking, book a call below</li>
+        </ul>
+        <button class="btn-primary" style="background:var(--jungle);color:var(--bone);width:100%" onclick="scrollToBooking('lm-success-cta')">Book a 20-minute call →</button>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ════════════════════════════════════════════════════════════════════════
+     BOOKING / CALENDLY
+════════════════════════════════════════════════════════════════════════ -->
+<div class="divider"></div>
+<div class="booking-section anchor-target" id="booking">
+  <div class="booking-inner">
+    <div class="booking-header">
+      <div>
+        <p class="label" style="margin-bottom:12px">Book a call</p>
+        <h2 class="h1" style="max-width:460px">One conversation. Everything you need to decide.</h2>
+        <ul class="booking-checks">
+          <li>
+            <div class="check-dot">
+              <svg width="9" height="8" viewBox="0 0 9 8" fill="none"><polyline points="1,4 3.5,6.5 8,1.5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            20 minutes — no hard close, no pressure
+          </li>
+          <li>
+            <div class="check-dot">
+              <svg width="9" height="8" viewBox="0 0 9 8" fill="none"><polyline points="1,4 3.5,6.5 8,1.5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            Full data room access within 24 hours of the call
+          </li>
+          <li>
+            <div class="check-dot">
+              <svg width="9" height="8" viewBox="0 0 9 8" fill="none"><polyline points="1,4 3.5,6.5 8,1.5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            Every question answered in writing, within 48 hours
+          </li>
+          <li>
+            <div class="check-dot">
+              <svg width="9" height="8" viewBox="0 0 9 8" fill="none"><polyline points="1,4 3.5,6.5 8,1.5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            Your ticket size modelled against the repayment timeline
+          </li>
+        </ul>
+      </div>
+      <div>
+        <p class="label" style="margin-bottom:14px">Raise is currently open</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px">
+          <div style="background:var(--white);padding:20px 18px">
+            <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:28px;color:var(--jungle);letter-spacing:-0.03em;line-height:1;margin-bottom:6px">$12M</div>
+            <div style="font-family:'Lora',serif;font-size:12px;color:#6b6b5b;font-style:italic">Total raise target</div>
+          </div>
+          <div style="background:var(--white);padding:20px 18px">
+            <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:28px;color:var(--jungle);letter-spacing:-0.03em;line-height:1;margin-bottom:6px">Q4 '26</div>
+            <div style="font-family:'Lora',serif;font-size:12px;color:#6b6b5b;font-style:italic">Target close date</div>
+          </div>
+          <div style="background:var(--white);padding:20px 18px">
+            <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:28px;color:var(--jungle);letter-spacing:-0.03em;line-height:1;margin-bottom:6px">80%</div>
+            <div style="font-family:'Lora',serif;font-size:12px;color:#6b6b5b;font-style:italic">OCF to repayment from Month 1</div>
+          </div>
+          <div style="background:var(--jungle);padding:20px 18px">
+            <div style="font-family:'DM Sans',sans-serif;font-weight:500;font-size:28px;color:var(--bone);letter-spacing:-0.03em;line-height:1;margin-bottom:6px">30%</div>
+            <div style="font-family:'Lora',serif;font-size:12px;color:var(--sand);font-style:italic">Equity retained post-repayment</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- CALENDLY WIDGET -->
+    <div id="calendly-container" class="calendly-wrap">
+    </div>
+    <!-- POST-BOOKING THANK YOU (shown after Calendly event_scheduled) -->
+    <div class="booking-thankyou" id="booking-thankyou">
+      <div class="ty-icon">
+        <svg width="26" height="22" viewBox="0 0 26 22" fill="none">
+          <polyline points="2,11 9,18 24,3" stroke="#E8E0D0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="ty-headline">You're booked. Miles will be ready.</div>
+      <p class="ty-sub">You'll receive a calendar confirmation now. Here's exactly what happens between now and your call.</p>
+      <div class="ty-steps">
+        <div class="ty-step">
+          <div class="ty-step-num">24h</div>
+          <div class="ty-step-title">Data room access</div>
+          <p class="ty-step-desc">Full business plan, financial model, and legal structure sent to your inbox within 24 hours.</p>
+        </div>
+        <div class="ty-step">
+          <div class="ty-step-num">48h</div>
+          <div class="ty-step-title">Pre-call prep</div>
+          <p class="ty-step-desc">Miles will review any questions you send in advance and model your specific ticket size.</p>
+        </div>
+        <div class="ty-step">
+          <div class="ty-step-num">Call</div>
+          <div class="ty-step-title">20 minutes</div>
+          <p class="ty-step-desc">Financial model walkthrough. Your questions. A clear next step — or a clear "not now."</p>
+        </div>
+      </div>
+      <div class="ty-prepare">
+        <div class="ty-prepare-label">What to prepare (optional)</div>
+        <ul class="ty-prepare-list">
+          <li>The investment amount you're considering (even a rough range)</li>
+          <li>Any specific questions about the Indonesian structure or legal protections</li>
+          <li>Whether you've previously invested in SE Asian hospitality</li>
+          <li>Nothing else — Miles will lead the conversation</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ════════════════════════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════════════════════ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-logo">Avenue One</div>
+    <div class="footer-links">
+      <a href="mailto:galli.miles@gmail.com" class="footer-link">galli.miles@gmail.com</a>
+      <a href="tel:+610425433834" class="footer-link">+61 0425 433 834</a>
+      <button class="footer-link" style="background:none;border:none;cursor:pointer" onclick="scrollToBooking('footer-cta')">Book a call</button>
+    </div>
+    <p class="footer-legal">Avenue One Singapore PTE LTD. This page is for informational purposes only and does not constitute a solicitation or offer to sell securities in any jurisdiction. Any investment in Avenue One involves significant risk. Prospective investors should conduct their own due diligence and consult qualified financial and legal advisors before making any investment decision. Past performance and projections do not guarantee future results.</p>
+  </div>
+</footer>
+<!-- ════════════════════════════════════════════════════════════════════════
+     JAVASCRIPT
+════════════════════════════════════════════════════════════════════════ -->
+<script>
+/* ── CONFIG ─────────────────────────────────────────────────────────────────
+   Replace these values before going live.
+   ─────────────────────────────────────────────────────────────────────── */
+const CONFIG = {
+  // Your Calendly booking page URL
+  // e.g. 'https://calendly.com/miles-galli/investor-call'
+  calendlyUrl: 'https://calendly.com/YOUR_USERNAME/investor-call',
+  // Optional: Zapier webhook to capture lead magnet submissions
+  // Leave as '' to disable — the success message will show but no data is sent
+  // e.g. 'https://hooks.zapier.com/hooks/catch/XXXXXXX/YYYYYYY/'
+  zapierWebhook: '',
+  // Your email (for mailto fallback on lead magnet)
+  contactEmail: 'galli.miles@gmail.com',
+  // Lead magnet PDF URL — replace with hosted PDF link
+  // e.g. Google Drive share link, Dropbox, S3, etc.
+  reportPdfUrl: 'https://drive.google.com/file/d/YOUR_FILE_ID/view',
+};
+/* ── UTM CAPTURE ─────────────────────────────────────────────────────────── */
+const utmParams = {};
+const urlParams = new URLSearchParams(window.location.search);
+['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(key => {
+  const val = urlParams.get(key);
+  if (val) {
+    utmParams[key] = val;
+    sessionStorage.setItem(key, val);
+  } else {
+    const stored = sessionStorage.getItem(key);
+    if (stored) utmParams[key] = stored;
+  }
+});
+// Populate hidden form fields
+document.addEventListener('DOMContentLoaded', () => {
+  const s = (id, val) => { const el = document.getElementById(id); if(el && val) el.value = val; };
+  s('lm_utm_source', utmParams.utm_source);
+  s('lm_utm_medium', utmParams.utm_medium);
+  s('lm_utm_campaign', utmParams.utm_campaign);
+});
+/* ── CALENDLY INIT ───────────────────────────────────────────────────────── */
+let calendlyMounted = false;
+let lmEmail = '';
+let lmName = '';
+function mountCalendly(source) {
+  const container = document.getElementById('calendly-container');
+  if (!container) return;
+  // Build UTM-appended URL
+  const url = new URL(CONFIG.calendlyUrl.includes('://') ? CONFIG.calendlyUrl : 'https://' + CONFIG.calendlyUrl);
+  if (utmParams.utm_source) url.searchParams.set('utm_source', utmParams.utm_source || 'landing_page');
+  if (utmParams.utm_medium) url.searchParams.set('utm_medium', utmParams.utm_medium || 'organic');
+  if (source) url.searchParams.set('utm_content', source);
+  if (typeof Calendly !== 'undefined') {
+    Calendly.initInlineWidget({
+      url: url.toString(),
+      parentElement: container,
+      prefill: {
+        email: lmEmail,
+        name: lmName,
+      },
+    });
+    calendlyMounted = true;
+    // Listen for booking completion
+    window.addEventListener('message', (e) => {
+      if (e.data && e.data.event && e.data.event === 'calendly.event_scheduled') {
+        showBookingThankyou();
+      }
+    });
+  } else {
+    // Fallback if Calendly script hasn't loaded
+    container.innerHTML = `
+      <div style="padding:60px 40px;text-align:center;background:var(--white)">
+        <p style="font-family:'DM Sans',sans-serif;font-size:16px;color:var(--jungle);margin-bottom:20px">
+          Ready to talk? Book directly with Miles.
+        </p>
+        <a href="${url.toString()}" target="_blank" rel="noopener"
+           style="display:inline-block;padding:14px 32px;background:var(--jungle);color:var(--bone);
+                  font-family:'DM Sans',sans-serif;font-weight:500;font-size:15px;
+                  text-decoration:none;border-radius:3px">
+          Open booking calendar →
+        </a>
+        <p style="font-family:'Lora',serif;font-style:italic;font-size:13px;color:#888;margin-top:16px">
+          Opens in a new tab
+        </p>
+      </div>`;
+  }
+}
+/* ── SCROLL + LAZY MOUNT ─────────────────────────────────────────────────── */
+function scrollToBooking(source) {
+  const el = document.getElementById('booking');
+  if (el) {
+    el.scrollIntoView({ behavior: 'smooth' });
+    setTimeout(() => {
+      if (!calendlyMounted) mountCalendly(source || 'cta');
+    }, 600);
+  }
+}
+function scrollToMagnet() {
+  const el = document.getElementById('report');
+  if (el) el.scrollIntoView({ behavior: 'smooth' });
+}
+// Mount Calendly when booking section is near viewport
+const bookingObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting && !calendlyMounted) {
+      mountCalendly('scroll');
+    }
+  });
+}, { rootMargin: '200px' });
+document.addEventListener('DOMContentLoaded', () => {
+  const bookingEl = document.getElementById('booking');
+  if (bookingEl) bookingObserver.observe(bookingEl);
+});
+/* ── LEAD MAGNET FORM ────────────────────────────────────────────────────── */
+async function handleLeadMagnet(e) {
+  e.preventDefault();
+  const form = e.target;
+  const btn = form.querySelector('.form-submit');
+  const name = document.getElementById('lm-name').value.trim();
+  const email = document.getElementById('lm-email').value.trim();
+  // Store for Calendly prefill
+  lmName = name;
+  lmEmail = email;
+  btn.disabled = true;
+  btn.textContent = 'Sending…';
+  const payload = {
+    first_name: name,
+    email: email,
+    source: 'lead_magnet_report',
+    timestamp: new Date().toISOString(),
+    ...utmParams,
+  };
+  // Send to Zapier webhook if configured
+  if (CONFIG.zapierWebhook) {
+    try {
+      await fetch(CONFIG.zapierWebhook, {
+        method: 'POST',
+        body: JSON.stringify(payload),
+        headers: { 'Content-Type': 'application/json' },
+        mode: 'no-cors',
+      });
+    } catch(err) {
+      // Silent fail — show success regardless
+      console.warn('Webhook delivery failed:', err);
+    }
+  }
+  // Show success state
+  document.getElementById('lm-form-content').style.display = 'none';
+  const successEl = document.getElementById('lm-success');
+  successEl.classList.add('visible');
+  // Open PDF in new tab (replace CONFIG.reportPdfUrl with live link)
+  if (CONFIG.reportPdfUrl && !CONFIG.reportPdfUrl.includes('YOUR_FILE')) {
+    setTimeout(() => window.open(CONFIG.reportPdfUrl, '_blank', 'noopener'), 800);
+  }
+  // Re-mount Calendly with prefill if not yet mounted
+  if (!calendlyMounted) mountCalendly('lm-success');
+}
+/* ── BOOKING THANK YOU ───────────────────────────────────────────────────── */
+function showBookingThankyou() {
+  const container = document.getElementById('calendly-container');
+  const thankyou = document.getElementById('booking-thankyou');
+  if (container) container.style.display = 'none';
+  if (thankyou) thankyou.classList.add('visible');
+  if (thankyou) thankyou.scrollIntoView({ behavior: 'smooth' });
+}
+/* ── REPAYMENT BAR CHART ─────────────────────────────────────────────────── */
+document.addEventListener('DOMContentLoaded', function() {
+  const balances = [11441124, 10437737, 9396428, 7549621, 5986509, 4404970, 2234359, 0];
+  const max = 11656800;
+  const container = document.getElementById('repay-bars');
+  if (!container) return;
+  balances.forEach(function(b) {
+    var pct = b === 0 ? 2 : Math.round(b / max * 100);
+    var bar = document.createElement('div');
+    bar.style.cssText = 'height:100%;display:flex;flex-direction:column;justify-content:flex-end';
+    var fill = document.createElement('div');
+    fill.style.cssText = 'height:' + pct + '%;background:' + (b === 0 ? '#4A5E3A' : '#1C2E1E') + ';transition:height 0.6s ease';
+    bar.appendChild(fill);
+    container.appendChild(bar);
+  });
+});
+</script>
+</body>
+</html>
